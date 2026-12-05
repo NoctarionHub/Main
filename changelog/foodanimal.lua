@@ -1,5 +1,21 @@
 return {
     {
+        Version = "version 1.7",
+        Date = "06 Dec 2026",
+        Changes = {
+            { Type = "Added", Text = "Christmas Pass" },
+            { Type = "Added", Text = "Snow Globe Event" },
+            { Type = "Added", Text = "Auto Fill Poster" },
+            { Type = "Added", Text = "Auto Fuse" },
+            { Type = "Added", Text = "Auto Reveal" },
+            { Type = "Added", Text = "Auto Claim PlayTime" },
+            { Type = "Added", Text = "Auto Claim Task" },
+            { Type = "Added", Text = "Auto Claim Daily & Weekly (Bonus Include)" },
+            { Type = "Added", Text = "Auto Buy Event Shop" },
+            { Type = "Removed", Text = "Deep Freeze Event" },
+        },
+    },
+    {
         Version = "version 1.6",
         Date = "28 Nov 2026",
         Changes = {
