@@ -13,6 +13,7 @@ return {
             { Type = "Added", Text = "Auto Claim Task" },
             { Type = "Added", Text = "Auto Claim Daily & Weekly (Bonus Include)" },
             { Type = "Added", Text = "Auto Buy Event Shop" },
+            { Type = "Fixed", Text = "Auto Cycle" },
             { Type = "Removed", Text = "Deep Freeze Event" },
         },
     },
