@@ -5,6 +5,7 @@ return {
         Changes = {
             { Type = "Added", Text = "Christmas Pass" },
             { Type = "Added", Text = "Snow Globe Event" },
+            { Type = "Added", Text = "Skip Talk With Sheriff Flake" },
             { Type = "Added", Text = "Auto Fill Poster" },
             { Type = "Added", Text = "Auto Fuse" },
             { Type = "Added", Text = "Auto Reveal" },
