@@ -1,5 +1,19 @@
 return {
     {
+        Version = "version 1.8",
+        Date = "13 Dec 2026",
+        Changes = {
+            { Type = "Added", Text = "Christmas Raffle" },
+            { Type = "Added", Text = "Skip Talk With Jingle The Elf" },
+            { Type = "Added", Text = "Auto Hit Elf" },
+            { Type = "Added", Text = "Auto Roll" },
+            { Type = "Added", Text = "Auto Claim Quest" },
+            { Type = "Added", Text = "Auto Claim Trail Index" },
+            { Type = "Fixed", Text = "Auto Claim Play Time Christmas Pass" },
+            { Type = "Removed", Text = "Snow Globe Event" },
+        },
+    },
+    {
         Version = "version 1.7",
         Date = "06 Dec 2026",
         Changes = {
