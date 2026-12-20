@@ -1,5 +1,15 @@
 return {
     {
+        Version = "version 1.9",
+        Date = "20 Dec 2026",
+        Changes = {
+            { Type = "Added", Text = "Christmas Tree Event" },
+            { Type = "Added", Text = "Skip Talk With Jingle The Elf" },
+            { Type = "Added", Text = "Auto Claim Christmas Tree" },
+            { Type = "Removed", Text = "Christmas Raffle Event" },
+        },
+    },
+    {
         Version = "version 1.8",
         Date = "13 Dec 2026",
         Changes = {
