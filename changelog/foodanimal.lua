@@ -1,5 +1,20 @@
 return {
     {
+        Version = "version 2.0",
+        Date = "20 Dec 2026",
+        Changes = {
+            { Type = "Added", Text = "Firework Vault Event" },
+            { Type = "Added", Text = "Countdown Clock Event" },
+            { Type = "Added", Text = "Skip Talk With Gus" },
+            { Type = "Added", Text = "Auto Claim Collection" },
+            { Type = "Added", Text = "Auto Claim Countdown Clock Reward" },
+            { Type = "Added", Text = "Auto Buy Shop" },
+            { Type = "Added", Text = "Auto Claim Index" },
+            { Type = "Removed", Text = "Advent Calendar Event" },
+            { Type = "Removed", Text = "Christmas Tree Event" },
+        },
+    },
+    {
         Version = "version 1.9",
         Date = "20 Dec 2026",
         Changes = {
